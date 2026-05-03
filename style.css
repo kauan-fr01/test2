@@ -1,0 +1,358 @@
+
+
+  .banner {
+            width: 100%;
+            height: 300px; /* altura do banner */
+            background-image: url('https://cdn.pixabay.com/photo/2019/12/02/10/38/web-4667382_1280.jpg'); /* caminho da imagem */
+            background-size: cover; /* cobre toda a área */
+            background-position: center; /* centraliza */
+            background-repeat: no-repeat;
+        }
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0a0b0e, #020f22);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+
+#home {
+    background: url("img/fundo.jpg") center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+
+#home::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+#home div {
+    position: relative;
+    z-index: 1;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3d31e7;
+}
+
+
+h2 {
+   margin-top: 30px;
+    margin-bottom: 10px;
+    color: #05bb05;
+    border-left: 5px solid #e2e7e2;
+    padding-left: 10px;
+}
+
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    color:white;
+}
+
+
+img {
+    display: block;
+    margin: 20px auto;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+
+ table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #c8c9cc;
+}
+
+section {
+    background: rgba(20, 20, 139, 0.685);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+hr {
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgba(41, 6, 197, 0.5);
+    justify-self: center;
+
+}
+div {
+    display: flex;
+    justify-content: center;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    color: white;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #fefffe;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+    height: 100px;
+}
+
+button {
+    background: #1e3799;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0b4772;
+}
+
+
+
+footer > li {
+    display: inline-block;
+    margin: 20px 10px;
+    list-style: none;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+}
+
+footer > li a {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    #home {
+        height: 60vh;
+    }
+
+    video{
+        max-width: 100%;
+    }
+
+    footer{
+        align-items: center;
+        flex-wrap: wrap-reverse;
+    }
+
+}
+table {
+    text-align: center;
+    border: 2px solid rgb(35, 14, 153);
+
+
+}
+
+.bg-body-tertiary {
+    background: #000000 !important;
+    margin: 0px;
+    
+    
+}
+
+
+
+.container-fluid{
+    background: #000000;
+    padding: 20px;
+    margin: 3px 0;
+    border-radius: 8px;
+    
+    
+}
+
+nav li a {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    color: rgb(191, 203, 204) !important;
+
+    
+}
+
+
+
+.navbar button{
+    
+    background-color: #ffffff;
+}
+
+.navbar-nav{
+    background-color: #000000;
+    
+}
+
+
+tbody tr td{
+    color: white !important;
+}
+
+
+.btn.btn-outline-facebook a{
+
+    color:white;
+    text-decoration: none;
+}
+
+.btn.btn-outline-facebook{
+    background: #1877f2;
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+}    
+
+.btn.btn-outline-facebook:hover{
+    background: #0d5dc4;
+}
+
+.btn.btn-outline-instagram a{
+    color:white;
+    text-decoration: none;
+    
+}
+
+.btn.btn-outline-instagram{
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+}
+
+.btn.btn-outline-instagram:hover{
+    opacity: 0.85;
+}
+
+.btn.btn-outline-linkedin a{
+    color:white;
+    text-decoration: none;    
+}
+
+.btn.btn-outline-linkedin{
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+    background: #0a66c2;
+}
+
+.btn.btn-outline-linkedin:hover{
+    background: #004182;
+}
+
+.btn.btn-outline-e-mail a{
+    color:white;
+    text-decoration: none;    
+
+}
+
+.btn.btn-outline-e-mail{
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+    background: rgb(119, 116, 119);
+}
+
+.btn.btn-outline-e-mail:hover{
+    background: rgba(128, 128, 128, 0.685);
+}
+
+.btn.btn-outline-whatsapp a{
+    color:white;
+    text-decoration: none;  
+}
+
+.btn.btn-outline-whatsapp{
+    background: #25d366;
+    text-align: center;
+    margin: 15px;
+    border-radius: 15px;
+    
+}
+
+.btn.btn-outline-whatsapp:hover{
+    background: #128c7e;
+
+}
+
